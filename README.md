@@ -1,1 +1,1 @@
-This branch holds the unaltered code that I first created. It is a simple filler website that has 2 pictures, filler text and headers. 
+This is the testing branch, this is where my partner Josie will make any changes and log them here: 
