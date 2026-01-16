@@ -48,4 +48,28 @@ footer {
      border-radius: 20px;
      margin-left: 0.5%;
     margin-right: 0.5%;
+    background-color: rgb(220, 148, 224);
+}
+
+/* Nav Bar Styling */
+.nav {
+    list-style-type: none;
+    background-color: rgb(139, 139, 172);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    color: rgb(218, 141, 154);
+}
+
+.nav li{
+    float: right;
+}
+
+.nav li a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 30px;
+    padding: 14px 16px;
 }
